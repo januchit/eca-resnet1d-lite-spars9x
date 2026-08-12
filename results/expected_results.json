@@ -1,0 +1,31 @@
+{
+  "_comment": "Verification targets for ECA-ResNet1D-Lite on SPARS9x. The data_pipeline block is deterministic and must match exactly. The accuracy block is subject to GPU/cuDNN non-determinism and should be checked within the stated tolerance, not asserted for equality.",
+
+  "data_pipeline": {
+    "subjects": 20,
+    "windows_retained": 5276,
+    "bouts_activity_only_rule": 239,
+    "per_class_window_counts": {
+      "Ext. Rotation 90 deg Abd.": 904,
+      "Biceps Strengthening": 861,
+      "Cross Chest Adduction": 879,
+      "Active Flexion": 830,
+      "Shoulder Girdle Stab.": 1022,
+      "Triceps Pull Downs": 780
+    },
+    "params": {
+      "trainable": 13036,
+      "non_trainable": 576,
+      "total": 13612
+    },
+    "macs_per_window": 459072
+  },
+
+  "accuracy": {
+    "tolerance_pp": 0.3,
+    "note": "cuDNN kernel selection is not bit-reproducible; do not assert equality, check the run's mean is within +/- 0.3 pp of the value below.",
+    "protocol_A_window_5fold": { "mean_pct": 98.84, "sd_pct": 0.30 },
+    "protocol_B_grouped_5fold": { "mean_pct": 97.36, "sd_pct": 1.93 },
+    "protocol_C_loso_20fold":  { "mean_pct": 97.77, "sd_pct": 2.33 }
+  }
+}

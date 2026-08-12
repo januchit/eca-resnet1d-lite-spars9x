@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "ECA-ResNet1D-Lite: reproducibility code for lightweight shoulder physiotherapy exercise recognition on wrist-worn IMU"
+type: software
+authors:
+  - family-names: Mekruksavanich
+    given-names: Sakorn
+    affiliation: "University of Phayao"
+  - family-names: Jitpattanakul
+    given-names: Anuchit
+    affiliation: "King Mongkut's University of Technology North Bangkok"
+    email: anuchit.j@sci.kmutnb.ac.th
+license: MIT
+preferred-citation:
+  type: article
+  title: "Lightweight Shoulder Physiotherapy Exercise Recognition via Efficient Channel Attention and Depthwise Separable Residual Networks on Wrist-Worn IMU"
+  authors:
+    - family-names: Mekruksavanich
+      given-names: Sakorn
+      affiliation: "University of Phayao"
+    - family-names: Jitpattanakul
+      given-names: Anuchit
+      affiliation: "King Mongkut's University of Technology North Bangkok"
+      email: anuchit.j@sci.kmutnb.ac.th
+  journal: Computers
+  publisher:
+    name: MDPI
+  year: 2026
+  notes: "Manuscript ID computers-4463393. Update volume/issue/article-number/DOI fields once the article is published."

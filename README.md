@@ -1,6 +1,6 @@
 # ECA-ResNet1D-Lite on SPARS9x — reproducibility repository
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/REPLACE_WITH_GITHUB_USER/eca-resnet1d-lite-spars9x/blob/main/notebooks/ECA_ResNet1D_Lite_SPARS9x.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/januchit/eca-resnet1d-lite-spars9x/blob/main/notebooks/ECA_ResNet1D_Lite_SPARS9x.ipynb)
 
 This repository contains the training code and configuration for **ECA-ResNet1D-Lite**, the
 model proposed in:
@@ -14,8 +14,7 @@ paper.** It ships only the proposed model — no baselines (TCN, DeepConvLSTM, I
 Transformer, TinyHAR, TinierHAR) and no attention-ablation variants (SE, CBAM, MHSA) — run
 under three cross-validation protocols on the SPARS9x dataset.
 
-> Update the Colab badge URL and the `PROVENANCE`/DOI fields in `CITATION.cff` once this
-> repository has a real GitHub location and the article has a final DOI.
+> Update the DOI field in `CITATION.cff` once the article is published.
 
 ## Getting the dataset
 

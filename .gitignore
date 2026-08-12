@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local run artifacts (never commit the dataset or trained weights)
+*.h5
+*.keras
+*.tflite
+eca_resnet1d_lite_results/
